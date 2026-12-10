@@ -8,27 +8,31 @@ export const Route = createFileRoute('/resume')({ component: Resume })
 const technicalSkills = [
   {
     label: 'Frontend',
-    values: ['React.js', 'Next.js', 'JavaScript', 'HTML5', 'CSS3', 'Responsive Design', 'Modular UI Components'],
+    values: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'TanStack Start', 'Tailwind CSS', 'HTML5 / CSS3', 'Responsive Design'],
   },
   {
     label: 'Backend',
-    values: ['Python', 'REST APIs', 'API Integrations', 'Next.js API Routes', 'SQL'],
+    values: ['Python', 'Node.js', 'Express.js', 'REST APIs', 'Next.js API Routes', 'Document Parsing', 'Streaming Responses', 'Scheduled Jobs'],
   },
   {
-    label: 'AI / LLM',
-    values: ['Generative AI', 'LLM Applications', 'LangChain', 'RAG', 'Agentic Workflows', 'Prompt Engineering', 'Multimodal AI', 'Quantization'],
+    label: 'Machine learning / Vision',
+    values: ['PyTorch', 'TensorFlow / Keras', 'Streamlit', 'Transfer Learning', 'Image Classification', 'YOLO Object Detection', 'Model Evaluation'],
   },
   {
-    label: 'AI Tools',
-    values: ['OpenRouter', 'GPT-4o-mini', 'Groq Whisper', 'Vercel'],
+    label: 'AI / Search integrations',
+    values: ['Groq Whisper', 'OpenRouter', 'Tavily', 'Academic Source Discovery', 'Text Similarity', 'Prompt Engineering'],
   },
   {
-    label: 'Database / Cloud',
-    values: ['Supabase', 'AWS EC2', 'Vercel', 'DNS', 'SSL', 'Environment Configuration'],
+    label: 'Databases',
+    values: ['SQL', 'PostgreSQL', 'SQLite', 'Supabase'],
+  },
+  {
+    label: 'Deployment',
+    values: ['Netlify', 'Render', 'Vercel', 'AWS EC2', 'Docker', 'DNS / SSL', 'Environment Configuration'],
   },
   {
     label: 'Tools',
-    values: ['Git', 'GitHub'],
+    values: ['Git', 'GitHub', 'Vite', 'Python unittest', 'Playwright', 'API Testing'],
   },
 ]
 
@@ -51,8 +55,9 @@ function Resume() {
         <h1 className="page-title">Full-stack developer by practice.<br /><em>AI product builder by focus.</em></h1>
         <p>
           Full stack developer and B.Tech Information Technology student with
-          hands-on experience in React, Next.js, REST APIs, LLM applications,
-          Supabase, AWS deployment, and campus leadership.
+          hands-on experience in React, TypeScript, Python, Node.js, REST APIs,
+          PostgreSQL, and cloud deployment. Recent projects cover document
+          similarity, website monitoring, ecommerce, and computer vision.
         </p>
       </header>
 

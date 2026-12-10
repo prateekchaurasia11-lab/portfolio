@@ -11,7 +11,7 @@ export const Route = createRootRoute({
       {
         name: 'description',
         content:
-          'Portfolio of Prateek Chaurasiya, a full stack developer and software engineer building AI-powered web products.',
+          'Prateek Chaurasiya, full stack developer. Explore Sourcewise, Website Error Reporter, EcoSort AI progress, and projects built with React, TypeScript, Python, and Node.js.',
       },
       { title: 'Prateek Chaurasiya - Full Stack Developer & AI Engineer' },
     ],
