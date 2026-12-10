@@ -2,7 +2,7 @@
 title: "Sourcewise — Document Similarity Checker"
 description: "A document similarity checker with web and academic source discovery, highlighted matching passages, and downloadable evidence reports."
 order: 1
-status: "Deployed · Access code required"
+status: "Public demo · No sign-in required"
 tags:
   - Python
   - JavaScript
@@ -10,9 +10,8 @@ tags:
   - Netlify
   - Render
 github: "https://github.com/prateekchaurasia11-lab/sourcewise"
-githubPrivate: true
 liveUrl: "https://sourcewise-prateekworks11.netlify.app"
-linkNote: "The interface is available to view; running a scan requires an access code. The GitHub repository is private."
+linkNote: "Open the demo without signing in. Academic-only checks need no provider key; general web discovery uses your own optional Tavily key. Hosted scan limits apply."
 ---
 
 ### What it does
@@ -24,7 +23,7 @@ linkNote: "The interface is available to view; running a scan requires an access
 
 ### Recent progress
 
-The frontend is deployed on Netlify and the authenticated Python backend runs on Render with restricted CORS and request limits. Functional verification covers document handling, matching, reporting, and a deployed scan.
+The public frontend is deployed on Netlify and the Python backend runs on Render with restricted CORS, bounded anonymous scans, and request limits. The GitHub repository is public. Functional verification covers document handling, matching, reporting, and hosted access controls.
 
 ### Continuing work
 

@@ -2,7 +2,7 @@
 title: "Website Error Reporter"
 description: "A website monitoring dashboard with scheduled HTTP checks, response-time history, outage and recovery tracking, and CSV reports."
 order: 2
-status: "Deployed · Owner sign-in required"
+status: "Public demo · No sign-in required"
 tags:
   - React
   - Node.js
@@ -11,9 +11,8 @@ tags:
   - SQLite
   - Render
 github: "https://github.com/prateekchaurasia11-lab/website-error-reporter"
-githubPrivate: true
-liveUrl: "https://website-error-reporter-9aoz.onrender.com"
-linkNote: "The deployed dashboard requires owner sign-in. The GitHub repository is private."
+liveUrl: "https://website-error-reporter-prateek.netlify.app"
+linkNote: "Explore live demo monitors, history, reports, and an unsaved website check without signing in. Saved changes remain owner-only. The GitHub repository is public."
 ---
 
 ### What it does
@@ -25,7 +24,7 @@ linkNote: "The deployed dashboard requires owner sign-in. The GitHub repository 
 
 ### Recent progress
 
-Deployed on Render with PostgreSQL readiness checks and a working health endpoint. Browser checks cover the dashboard workflows alongside backend verification.
+The public frontend runs on Netlify and connects to the existing Render API and PostgreSQL database. Public demo monitors show the portfolio and Sourcewise; other owner records stay private. Browser checks cover public access and owner-only controls alongside backend verification.
 
 ### Current scope
 
