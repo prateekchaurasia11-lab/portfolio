@@ -52,7 +52,7 @@ function PortfolioHome() {
             <span>Currently</span>
             Sourcewise, monitoring,<br />and EcoSort AI
           </div>
-          <div className="art-monogram">P</div>
+          <img className="hero-portrait" src="/prateek-cutout.png" alt="" fetchPriority="high" />
           <div className="art-card art-card-bottom">
             <Sparkles size={17} />
             <span>React, Python, Node.js,<br />and computer vision</span>
@@ -118,7 +118,7 @@ function PortfolioHome() {
           <div><strong>7th</strong><span>Current semester</span></div>
           <div><strong>800+</strong><span>Event registrations coordinated</span></div>
           <div><strong>2nd</strong><span>College hackathon position</span></div>
-          <div><strong>2024</strong><span>Noon Referral Program top performer</span></div>
+          <div><strong>2024</strong><span>Notion Referral Program top performer</span></div>
         </div>
       </section>
 

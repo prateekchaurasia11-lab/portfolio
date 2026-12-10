@@ -43,7 +43,7 @@ const achievements = [
   },
   {
     title: 'Top Performer',
-    detail: 'Noon Referral Program, 2024. Recognized for digital outreach and referral performance.',
+    detail: 'Notion Referral Program, 2024. Recognized for digital outreach and referral performance.',
   },
 ]
 
