@@ -22,5 +22,5 @@ A personal portfolio needs to present skills, projects, and contact details clea
 - Built a responsive portfolio with TanStack Start, React, TypeScript, and Tailwind CSS.
 - Kept projects, internship, leadership, and education in typed Markdown collections.
 - Added recent project activity, direct demo and GitHub links, and clear access notes.
-- Presented EcoSort AI as work in progress without a demo or repository link.
+- Presented EcoSort AI as in development, keeping the demo and detailed progress private.
 - Updated the skills overview to reflect Python, Node.js, SQL databases, deployment, and computer-vision work.

@@ -5,9 +5,10 @@ type ProjectLinksProps = {
   githubPrivate?: boolean
   liveUrl?: string
   linkNote?: string
+  compact?: boolean
 }
 
-export function ProjectLinks({ github, githubPrivate, liveUrl, linkNote }: ProjectLinksProps) {
+export function ProjectLinks({ github, githubPrivate, liveUrl, linkNote, compact }: ProjectLinksProps) {
   if (!github && !liveUrl) return null
 
   return (
@@ -24,7 +25,7 @@ export function ProjectLinks({ github, githubPrivate, liveUrl, linkNote }: Proje
           </a>
         )}
       </div>
-      {linkNote && <p className="project-link-note">{linkNote}</p>}
+      {linkNote && !compact && <p className="project-link-note">{linkNote}</p>}
     </div>
   )
 }

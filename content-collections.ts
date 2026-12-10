@@ -61,6 +61,9 @@ const projects = defineCollection({
     liveUrl: z.string().optional(),
     linkNote: z.string().optional(),
     image: z.string().optional(),
+    video: z.string().optional(),
+    poster: z.string().optional(),
+    privateDetails: z.boolean().default(false),
     content: z.string(),
   }),
 })

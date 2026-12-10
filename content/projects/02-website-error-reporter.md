@@ -1,7 +1,9 @@
 ---
 title: "Website Error Reporter"
 description: "A website monitoring dashboard with scheduled HTTP checks, response-time history, outage and recovery tracking, and CSV reports."
-order: 2
+order: 3
+video: "/project-videos/website-error-reporter.mp4"
+poster: "/project-videos/website-error-reporter.jpg"
 status: "Public demo · No sign-in required"
 tags:
   - React

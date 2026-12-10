@@ -2,7 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { allJobs, allProjects } from 'content-collections'
 import { ArrowDownRight, ArrowUpRight, Asterisk, Sparkles } from 'lucide-react'
 import { formatDateRange } from '@/lib/utils'
-import { ProjectLinks } from '@/components/project-links'
+import { ProjectCard } from '@/components/project-card'
 
 export const Route = createFileRoute('/')({
   component: PortfolioHome,
@@ -17,7 +17,7 @@ const capabilities = [
   'Netlify and Render',
 ]
 
-const featuredProjects = [...allProjects].sort((a, b) => a.order - b.order).slice(0, 4)
+const featuredProjects = [...allProjects].sort((a, b) => a.order - b.order).slice(0, 3)
 
 function PortfolioHome() {
   return (
@@ -81,32 +81,7 @@ function PortfolioHome() {
         </div>
 
         <div className="project-grid">
-          {featuredProjects.map((project, index) => (
-            <article className={`project-tile project-${index + 1}`} key={project.title}>
-              <div className="project-visual" aria-hidden="true">
-                <div className="mock-window">
-                  <span /><span /><span />
-                  <div className="mock-content" />
-                </div>
-              </div>
-              <div className="project-details">
-                <div>
-                  <span className="project-status">{project.status}</span>
-                  <h3>{project.title}</h3>
-                  <p>{project.description}</p>
-                  {project.progress.length > 0 && (
-                    <ul className="project-progress" aria-label={`${project.title} progress`}>
-                      {project.progress.map((item) => <li key={item}>{item}</li>)}
-                    </ul>
-                  )}
-                  <ProjectLinks {...project} />
-                </div>
-                <div className="project-tags">
-                  {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
-                </div>
-              </div>
-            </article>
-          ))}
+          {featuredProjects.map(project => <ProjectCard project={project} key={project.title} />)}
         </div>
         <Link to="/projects" className="button button-outline">
           View project details <ArrowUpRight size={18} />
@@ -126,9 +101,8 @@ function PortfolioHome() {
               scheduled checks, incident history, and PostgreSQL-backed monitoring.
             </p>
             <p>
-              I am also developing EcoSort AI, combining waste classification
-              and object detection. Model training and validation are progressing;
-              independent-photo evaluation and deployment remain ahead.
+              EcoSort AI remains in development. Its demo and detailed progress
+              are private while work continues.
             </p>
             <p>
               Beyond product work, I contribute to campus communities as a TEDx
