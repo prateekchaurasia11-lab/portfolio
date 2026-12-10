@@ -101,8 +101,8 @@ function PortfolioHome() {
               scheduled checks, incident history, and PostgreSQL-backed monitoring.
             </p>
             <p>
-              EcoSort AI remains in development. Its demo and detailed progress
-              are private while work continues.
+              EcoSort AI remains in development, combining waste classification
+              and object detection. Watch the preview and explore its current progress.
             </p>
             <p>
               Beyond product work, I contribute to campus communities as a TEDx
