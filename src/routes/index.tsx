@@ -2,6 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { allJobs, allProjects } from 'content-collections'
 import { ArrowDownRight, ArrowUpRight, Asterisk, Sparkles } from 'lucide-react'
 import { formatDateRange } from '@/lib/utils'
+import { ProjectCard } from '@/components/project-card'
 
 export const Route = createFileRoute('/')({
   component: PortfolioHome,
@@ -9,10 +10,14 @@ export const Route = createFileRoute('/')({
 
 const capabilities = [
   'Full-stack development',
-  'Generative AI',
-  'React and Next.js',
-  'AWS and Supabase',
+  'React and TypeScript',
+  'Python and Node.js',
+  'PostgreSQL and SQLite',
+  'Computer vision',
+  'Netlify and Render',
 ]
+
+const featuredProjects = [...allProjects].sort((a, b) => a.order - b.order).slice(0, 3)
 
 function PortfolioHome() {
   return (
@@ -21,12 +26,13 @@ function PortfolioHome() {
         <div className="hero-copy reveal">
           <p className="kicker"><Asterisk size={16} /> Full Stack Developer + AI/GenAI</p>
           <h1>
-            I build production web products with <em>AI.</em>
+            I build useful software for the <em>real world.</em>
           </h1>
           <p className="hero-intro">
             I am Prateek Chaurasiya, a B.Tech Information Technology student at
-            HBTU Kanpur and a full stack developer. I build with React, Next.js,
-            REST APIs, Supabase, AWS, and practical AI workflows.
+            HBTU Kanpur and a full stack developer. My recent work spans document
+            similarity, website monitoring, ecommerce, and computer vision with
+            React, TypeScript, Python, Node.js, and SQL.
           </p>
           <div className="hero-actions">
             <Link to="/projects" className="button button-primary">
@@ -44,12 +50,12 @@ function PortfolioHome() {
           <div className="art-orbit orbit-two" />
           <div className="art-card art-card-top">
             <span>Currently</span>
-            Building full-stack and<br />AI products
+            Sourcewise, monitoring,<br />and EcoSort AI
           </div>
-          <div className="art-monogram">P</div>
+          <img className="hero-portrait" src="/prateek-cutout.png" alt="" fetchPriority="high" />
           <div className="art-card art-card-bottom">
             <Sparkles size={17} />
-            <span>React, Next.js, and<br />GenAI product work</span>
+            <span>React, Python, Node.js,<br />and computer vision</span>
           </div>
         </div>
       </section>
@@ -66,35 +72,16 @@ function PortfolioHome() {
         <div className="section-heading">
           <div>
             <span className="eyebrow">01 / Selected work</span>
-            <h2>Built for real users,<br />deployed with care.</h2>
+            <h2>Recent projects.<br /><em>Work in progress.</em></h2>
           </div>
           <p>
-            Recent work across Next.js, React, REST APIs, cloud deployment, and
-            LLM-powered product development.
+            Document analysis, website monitoring, and a test storefront, alongside
+            ongoing waste-classification research. Updated December 2026.
           </p>
         </div>
 
         <div className="project-grid">
-          {allProjects.map((project, index) => (
-            <article className={`project-tile project-${index + 1}`} key={project.title}>
-              <div className="project-visual" aria-hidden="true">
-                <div className="mock-window">
-                  <span /><span /><span />
-                  <div className="mock-content" />
-                </div>
-              </div>
-              <div className="project-details">
-                <div>
-                  <span className="project-number">0{index + 1}</span>
-                  <h3>{project.title}</h3>
-                  <p>{project.description}</p>
-                </div>
-                <div className="project-tags">
-                  {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
-                </div>
-              </div>
-            </article>
-          ))}
+          {featuredProjects.map(project => <ProjectCard project={project} key={project.title} />)}
         </div>
         <Link to="/projects" className="button button-outline">
           View project details <ArrowUpRight size={18} />
@@ -108,9 +95,14 @@ function PortfolioHome() {
           <div className="about-copy">
             <p>
               I build clear, responsive product experiences and connect them to
-              practical APIs, databases, AI services, and cloud deployment. My
-              current work includes LLM applications, LangChain, RAG, agentic
-              workflows, prompt engineering, and multimodal AI.
+              practical APIs, databases, AI services, and cloud deployment.
+              Sourcewise brings together document parsing, source discovery,
+              text matching, and streamed reports. Website Error Reporter adds
+              scheduled checks, incident history, and PostgreSQL-backed monitoring.
+            </p>
+            <p>
+              EcoSort AI remains in development, combining waste classification
+              and object detection. Watch the preview and explore its current progress.
             </p>
             <p>
               Beyond product work, I contribute to campus communities as a TEDx
@@ -126,7 +118,7 @@ function PortfolioHome() {
           <div><strong>7th</strong><span>Current semester</span></div>
           <div><strong>800+</strong><span>Event registrations coordinated</span></div>
           <div><strong>2nd</strong><span>College hackathon position</span></div>
-          <div><strong>2024</strong><span>Noon Referral Program top performer</span></div>
+          <div><strong>2024</strong><span>Notion Referral Program top performer</span></div>
         </div>
       </section>
 

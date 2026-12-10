@@ -1,11 +1,16 @@
 ---
 title: "Portfolio Website"
-description: "A responsive personal portfolio built with modular UI sections and smooth cross-device navigation."
+description: "A React and TypeScript portfolio with Markdown-powered project case studies, a skills overview, resume, and contact pages."
+order: 7
+status: "Live · Updated December 2026"
 tags:
-  - HTML
-  - CSS
-  - JavaScript
-  - Responsive Design
+  - React
+  - TypeScript
+  - TanStack Start
+  - Tailwind CSS
+  - Netlify
+github: "https://github.com/prateekchaurasia11-lab/portfolio"
+liveUrl: "https://portfolioxprateek.netlify.app"
 ---
 
 ### The challenge
@@ -14,7 +19,8 @@ A personal portfolio needs to present skills, projects, and contact details clea
 
 ### The approach
 
-- Designed a fully responsive personal portfolio with modular UI components.
-- Built navigation patterns that make the site easy to move through.
-- Optimized layout for cross-device compatibility.
-- Improved load speed and user retention through cleaner structure.
+- Built a responsive portfolio with TanStack Start, React, TypeScript, and Tailwind CSS.
+- Kept projects, internship, leadership, and education in typed Markdown collections.
+- Added recent project activity, direct demo and GitHub links, and clear access notes.
+- Presented EcoSort AI with a video preview and current development progress.
+- Updated the skills overview to reflect Python, Node.js, SQL databases, deployment, and computer-vision work.

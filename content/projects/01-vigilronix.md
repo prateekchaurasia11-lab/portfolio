@@ -1,5 +1,7 @@
 ---
 title: "Vigilronyx Corporate Website"
+order: 5
+status: "Internship project"
 description: "A production React website for an AI startup, deployed with REST APIs and AWS infrastructure."
 tags:
   - React.js
@@ -7,7 +9,8 @@ tags:
   - AWS EC2
   - DNS Management
   - SSL
-liveUrl: "https://vigilronix.com/"
+liveUrl: "https://vigilronyx.com/"
+linkNote: "Company website. The source repository is not publicly available."
 ---
 
 ### The challenge
