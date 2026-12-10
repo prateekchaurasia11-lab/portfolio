@@ -78,8 +78,8 @@ em { font-family: 'Newsreader', serif; font-weight: 500; }
 .orbit-two { transform: rotate(-28deg) scaleX(1.5); }
 .art-card { position: absolute; z-index: 2; padding: 18px 20px; background: rgba(241, 238, 230, .95); box-shadow: 0 16px 50px rgba(26,35,89,.25); font-size: 0.78rem; font-weight: 700; line-height: 1.45; }
 .art-card span { display: block; margin-bottom: 5px; color: var(--muted); font-family: 'DM Mono', monospace; font-size: 0.58rem; text-transform: uppercase; letter-spacing: .08em; }
-.art-card-top { top: 14%; left: 7%; transform: rotate(-5deg); }
-.art-card-bottom { right: 7%; bottom: 14%; display: flex; align-items: center; gap: 10px; transform: rotate(4deg); }
+.art-card-top { bottom: 25%; left: 3%; transform: rotate(-5deg); }
+.art-card-bottom { right: 3%; bottom: 6%; display: flex; align-items: center; gap: 10px; transform: rotate(4deg); }
 .art-card-bottom span { margin: 0; color: var(--ink); font-family: 'Manrope', sans-serif; font-size: .72rem; text-transform: none; letter-spacing: 0; }
 
 .marquee { overflow: hidden; padding: 18px 0; border-block: 1px solid var(--line); }
